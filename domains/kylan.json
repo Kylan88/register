@@ -1,0 +1,16 @@
+{
+    "description": "Portfolio personnel de Kylan, développeur web et web designer (React, Tailwind, Framer Motion). Hébergé sur Vercel.",
+    "domaine": "is a-cool.dev",  
+    "sous-domaine": "kylan",  
+
+    "propriétaire": {
+        "repo": "https://github.com/Kylan88/Portfolio.git",  
+        "email": "mine888kylan@gmail.com" 
+    },
+
+    "enregistrement": {
+        "CNAME": "cname.vercel-dns.com"  
+    },
+
+    "proxié": false 
+}
